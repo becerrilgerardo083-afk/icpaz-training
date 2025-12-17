@@ -1,0 +1,13 @@
+RewriteEngine On
+
+# Forzar HTTPS si está disponible
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Proteger archivos sensibles
+<Files ~ "\.env$|\.sql$|\.db$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+Options -Indexes

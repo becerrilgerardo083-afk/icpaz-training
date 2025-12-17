@@ -1,0 +1,14 @@
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Directorios de IDE/Editor
+.vscode/
+.idea/
+
+# Directorios de despliegue locales
+dist/
+build/
